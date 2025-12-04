@@ -28,7 +28,7 @@ gradebook_analyzer/
 
 🛠️ How to Run the Program
 Clone the repository:
-git clone <your-repo-link>
+git clone <https://github.com/harshitkumar378/Assignment.2-python.git>
 Navigate to the folder:
 cd gradebook_analyzer
 Run the program:
